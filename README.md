@@ -1,4 +1,4 @@
-# 📊 Olist Seller RFM Segmentation
+#  Olist Seller RFM Segmentation
 
 > Segmenting 2,970 e-commerce sellers by behaviour to identify revenue concentration, at-risk sellers, and growth opportunities.
 
